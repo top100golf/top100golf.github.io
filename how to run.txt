@@ -18,5 +18,7 @@ top100golf.github.io folder
 Github
 - https://github.com/settings/personal-access-tokens/new
 - Go to classic version, create new classic token and allow ALL permissions
+- Copy token 
 - cdd, ls top100golf.github.io
 - ran this due to getting hanging HTTP 400 curl 22 The requested URL returned error: git config http.postBuffer 524288000 (though looks like it might have pushed properly anyway)
+- gs, ga, gc, gp, use token
