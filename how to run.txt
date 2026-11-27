@@ -16,6 +16,7 @@ top100golf.github.io folder
 - clear .Rmd files
 
 Github
+- log in to top100golf GitHub
 - https://github.com/settings/personal-access-tokens/new
 - Go to classic version, create new classic token and allow ALL permissions
 - Copy token 
