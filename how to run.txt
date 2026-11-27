@@ -15,6 +15,7 @@ top100golf.github.io folder
 - Build > Build Website
 - clear .Rmd files
 
+CLEAR RMD FILES FIRST BEFORE DOING THIS
 Github
 - log in to top100golf GitHub
 - https://github.com/settings/personal-access-tokens/new
