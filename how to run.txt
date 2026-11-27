@@ -1,23 +1,24 @@
 golf_course_rankings folder
 - Add any new courses to course info database in data folder
-- new excel sheet golf_magazine_2026.xlsx in rankings folder
+- new excel sheet golf_magazine_XXXX.xlsx in rankings folder
 - course_info.R: update course info RDS and append new rankings 
-- plot_rankings.R: When new year included, fix course year data for x-axis in plot rankings (rep 21 to 22 when new Golf Digest comes and year added). When new golf magazine, fix any filters 
+- plot_rankings.R: When new year included, fix course year data for x-axis in plot rankings (rep 22 to 23 when new Golf Digest comes and year added). When new golf magazine, fix any filters 
 - plot_rankings.R: Look for new course singletons to turn into dots or back into lines 
 - Fix course year data for x-axis in single_course.Rmd
 - Edit candidate years in the top 100 and ex top 100 file
 - Check designers.Rmd to see if anything has changed. Note designer PNG is hosted in the top100golf.github.io folder so copy to both 
 
 top100golf.github.io folder
-- Look at _site.yml file for which base RMDs need to be copied from the golf_course_rankings directory (last time: about, index, top 100, ex top 100, designers, states). After Golf Magazine 2025/2026, create new rankings_2025_2026 (don't create after new Golf Digest since only half complete)
+-_site.yml file: After Golf Magazine 2027/2028, create new rankings_2027_2028 (don't create after new Golf Digest since only half complete)
 - generate all year tables
 - generate all courses
+- generate all other
 - Build > Build Website
 - clear .Rmd files
 
-CLEAR RMD FILES FIRST BEFORE DOING THIS
+CLEAR RMD FILES FIRST BEFORE DOING THIS OR THEY WILL ALL BE PUSHED
 Github
-- log in to top100golf GitHub
+- log in to top100golf GitHub in incognito window
 - https://github.com/settings/personal-access-tokens/new
 - Go to classic version, create new classic token and allow ALL permissions
 - Copy token 
