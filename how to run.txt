@@ -1,6 +1,6 @@
 golf_course_rankings folder
 - Add any new courses to course info database in data folder
-- new excel sheet golf_magazine_2024.xlsx in rankings folder
+- new excel sheet golf_magazine_2026.xlsx in rankings folder
 - course_info.R: update course info RDS and append new rankings 
 - plot_rankings.R: When new year included, fix course year data for x-axis in plot rankings (rep 21 to 22 when new Golf Digest comes and year added). When new golf magazine, fix any filters 
 - plot_rankings.R: Look for new course singletons to turn into dots or back into lines 
